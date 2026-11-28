@@ -10,10 +10,10 @@
 
 		<!-- NuGet Package Identity -->
 		<PackageId>SkyWebFramework.Utilities</PackageId>
-		<Version>1.1.1</Version>
-		<PackageVersion>1.1.1</PackageVersion>
-		<AssemblyVersion>1.1.1.0</AssemblyVersion>
-		<FileVersion>1.1.1.0</FileVersion>
+		<Version>1.1.2</Version>
+		<PackageVersion>1.1.2</PackageVersion>
+		<AssemblyVersion>1.1.2.0</AssemblyVersion>
+		<FileVersion>1.1.2.0</FileVersion>
 
 		<!-- Author Information -->
 		<Authors>Surya Pratap Singh</Authors>
@@ -57,6 +57,9 @@
 
 		<!-- Release Notes -->
 		<PackageReleaseNotes>
+			Version 1.1.2 - Cross-Platform SanitizeFileName Fix
+			- Updated EasyString.SanitizeFileName to consistently sanitize invalid filename characters across Windows and Unix/Linux platforms.
+
 			Version 1.1.1 - NuGet README Formatting Fix
 			- Updated README.md to pure Markdown (removed raw HTML tags and relative image paths) for clean rendering on NuGet.org.
 

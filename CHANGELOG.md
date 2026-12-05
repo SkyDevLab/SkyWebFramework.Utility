@@ -2,7 +2,7 @@
 
 All notable changes to **SkyWebFramework.Utilities** are documented in this file.
 
-## [1.1.3] - 2026-12-05
+## [1.1.4] - 2026-12-05
 
 ### Changed
 - Added CHANGELOG.md, CONTRIBUTING.md, and SECURITY.md open-source documentation.
